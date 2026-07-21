@@ -1,0 +1,10 @@
+{
+  "name": "DeepL Translation",
+  "description": "Translate your text using DeepL API",
+  "uuid": "deepl-translate@phuon2412@gmail.com",
+  "shell-version": [
+    "48"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.deepl-translate",
+  "version": 1
+}

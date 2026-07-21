@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="deepl-translate">
+  <schema id="org.gnome.shell.extensions.deepl-translate" path="/org/gnome/shell/extensions/deepl-translate/">
+
+    <key name="api-key" type="s">
+      <default>""</default>
+      <summary>API Key here</summary>
+      <description>
+        Insert your API Key here depends on translation tools
+      </description>
+    </key>
+
+     <key name="source-lang" type="s">
+      <default>"EN"</default>
+      <summary>Source Language for translation</summary>
+      <description>
+        Your source language needed for translation.
+      </description>
+    </key>
+
+     <key name="target-lang" type="s">
+      <default>"EN"</default>
+      <summary>Target Language for translation</summary>
+      <description>
+        Your target language needed for translation.
+      </description>
+    </key>
+
+    <key name="tools" type="s">
+      <default>"deepl-free"</default>
+      <summary>Tool used for translation</summary>
+      <description>
+        Select your tool for translation.
+      </description>
+    </key>
+
+  </schema>
+</schemalist>

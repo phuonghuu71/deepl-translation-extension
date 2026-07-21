@@ -1,0 +1,23 @@
+/* Add your custom extension styling here */
+.translate-menu-box {
+  width: 300px;
+  spacing: 6px;
+}
+
+.header-box {
+  spacing: 6px;
+}
+
+.translate-box {
+  spacing: 6px;
+}
+
+.translate-entry {
+  width: 200px;
+  max-width: 200px;
+}
+
+.text-base {
+  font-size: 14px;
+  font-weight: bold;
+}
